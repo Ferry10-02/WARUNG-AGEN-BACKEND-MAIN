@@ -1,0 +1,123 @@
+:root {
+    --primary: #0f8a3f;
+    --accent: #ff6d3a;
+    --surface: #ffffff;
+    --surface-soft: #f8fafc;
+    --bg: #f4f6fb;
+    --text: #111827;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --radius: 16px;
+    font-family: Inter, system-ui, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #ffffff 0%, #f4f6fb 100%);
+    color: var(--text);
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    width: min(1120px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 24px 0;
+}
+
+.page-title {
+    font-size: clamp(2rem, 3vw, 2.6rem);
+    letter-spacing: -0.04em;
+    line-height: 1.05;
+}
+
+.primary-btn,
+.secondary-btn {
+    border: none;
+    border-radius: 999px;
+    padding: 14px 24px;
+    font-weight: 700;
+}
+
+.primary-btn {
+    background: linear-gradient(135deg, var(--primary), #047a35);
+    color: white;
+}
+
+.secondary-btn {
+    background: var(--surface-soft);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+
+.grid {
+    display: grid;
+    gap: 24px;
+}
+
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.card-padding {
+    padding: 24px;
+}
+
+.styled-input,
+.styled-textarea,
+.styled-select {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 16px;
+    background: var(--surface-soft);
+    color: var(--text);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.styled-input:focus,
+.styled-textarea:focus,
+.styled-select:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(15, 138, 63, 0.12);
+}
+
+.alert {
+    border-radius: 16px;
+    padding: 18px 22px;
+    background: rgba(15, 138, 63, 0.08);
+    color: #14532d;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 20px 16px;
+    }
+}
